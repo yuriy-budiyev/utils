@@ -1,6 +1,6 @@
 [versions]
-agp = "9.5.1"
-kotlin = "2.5.0-RC"
+agp = "9.5.3"
+kotlin = "2.5.0-RC2"
 kotlin-coroutines = "1.11.0"
 androidx-annotation = "1.11.0"
 androidx-annotation-experimental = "1.6.0"
