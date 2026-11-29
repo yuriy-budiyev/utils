@@ -13,8 +13,7 @@
 
         <activity
             android:name="com.github.yuriybudiyev.MainActivity"
-            android:exported="true"
-            android:label="@string/activity_main">
+            android:exported="true">
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -24,7 +23,6 @@
 
         <activity
             android:name="com.github.yuriybudiyev.diff_util.DiffUtilActivity"
-            android:exported="false"
-            android:label="@string/activity_diff_util" />
+            android:exported="false" />
     </application>
 </manifest>

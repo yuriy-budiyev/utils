@@ -1,5 +1,4 @@
 <resources>
-    <string name="app_name">Playground</string>
-    <string name="activity_main">Playground</string>
-    <string name="activity_diff_util">DiffUtil</string>
+    <string name="app_name">Program Codes</string>
+    <string name="diff_util">Diff Util</string>
 </resources>

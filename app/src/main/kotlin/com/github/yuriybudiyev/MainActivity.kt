@@ -49,7 +49,7 @@ class MainActivity: EdgeToEdgeWithSystemBarsInsetsActivity() {
         diffUtilButton.backgroundTintList = buildButtonColorStateList(colors)
         diffUtilButton.setTextColor(colors.onButtonBackground)
         diffUtilButton.isAllCaps = false
-        diffUtilButton.text = getString(R.string.activity_diff_util)
+        diffUtilButton.text = getString(R.string.diff_util)
         diffUtilButton.setOnClickListener {
             startActivity(
                 Intent(
