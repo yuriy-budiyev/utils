@@ -8,6 +8,8 @@ kotlin {
         add("-Xreturn-value-checker=full")
         add("-Xname-based-destructuring=complete")
         add("-Xcompanion-blocks-and-extensions")
+        add("-opt-in=kotlin.contracts.ExperimentalContracts")
+        add("-opt-in=kotlinx.coroutines.ExperimentalCoroutinesApi")
     }
 }
 
@@ -42,6 +44,11 @@ android {
 
     buildFeatures {
         buildConfig = true
+    }
+
+    dependenciesInfo {
+        includeInApk = true
+        includeInBundle = true
     }
 
     packaging {
