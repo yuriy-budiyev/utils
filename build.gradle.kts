@@ -1,9 +1,9 @@
 plugins {
-    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.android.application).apply(false)
 }
 
 buildscript {
     dependencies {
-        classpath(libs.kotlin.plugin)
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:${libs.versions.kotlin.get()}")
     }
 }
